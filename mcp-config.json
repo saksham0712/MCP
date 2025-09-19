@@ -1,0 +1,30 @@
+{
+  "server": {
+    "name": "custom-mcp-server",
+    "version": "1.0.0",
+    "transport": "stdio",
+    "http": {
+      "port": 3000,
+      "host": "0.0.0.0"
+    }
+  },
+  "security": {
+    "allowExecuteCommand": false,
+    "allowedFileExtensions": [
+      ".txt",
+      ".md",
+      ".json",
+      ".js",
+      ".py"
+    ],
+    "allowedDomains": [
+      "localhost",
+      "127.0.0.1"
+    ]
+  },
+  "logging": {
+    "level": "info",
+    "format": "json"
+  }
+}
+
