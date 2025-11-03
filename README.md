@@ -4,6 +4,10 @@
 
 Model Context Protocol (MCP) is an open standard that enables seamless integration between AI applications and external data sources and tools. This guide provides a complete end-to-end implementation with all necessary configuration files and integration examples for ChatGPT, Claude, and other AI models.
 
+<a href="https://glama.ai/mcp/servers/@saksham0712/MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@saksham0712/MCP/badge" alt="Complete Implementation Guide MCP server" />
+</a>
+
 ## 📋 Table of Contents
 
 - [What is MCP?](#what-is-mcp)
@@ -276,4 +280,3 @@ If you encounter any issues:
 ---
 
 *Happy coding with MCP! 🚀*
-
